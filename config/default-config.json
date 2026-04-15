@@ -1,0 +1,25 @@
+{
+  "name": "病案首页 vs 医保结算清单 默认配置",
+  "version": "1.0.0",
+  "description": "默认配置文件，可通过 CLI --config 参数指定其他配置文件",
+  "output": "./output",
+  "homepageFormat": "csv",
+  "insuranceFormat": "csv",
+  "tolerance": 0,
+  "anonymize": false,
+  "checkOrder": false,
+  "customMapping": null,
+  "fieldMapping": {
+    "alignKeys": ["patientId", "visitNo"],
+    "numericTolerance": 0
+  },
+  "report": {
+    "includeUnmatched": true,
+    "includeRemediations": true,
+    "includeCharts": true
+  },
+  "metadata": {
+    "createdAt": "2026-04-12",
+    "notes": "此为默认配置，CLI 参数优先级：命令行参数 > 指定配置文件 > .env 环境变量 > 此默认配置"
+  }
+}

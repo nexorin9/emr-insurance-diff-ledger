@@ -1,0 +1,235 @@
+[
+  {
+    "recordId": "REC004",
+    "patientId": "P000004",
+    "visitNo": 3,
+    "differences": [
+      {
+        "field": "mainDiagnosis",
+        "homePageValue": "J18.901",
+        "insuranceValue": "N39.000",
+        "differenceType": "main_diagnosis_mismatch"
+      }
+    ]
+  },
+  {
+    "recordId": "REC005",
+    "patientId": "P000005",
+    "visitNo": 1,
+    "differences": [
+      {
+        "field": "mainDiagnosis",
+        "homePageValue": "J18.901",
+        "insuranceValue": "K29.500",
+        "differenceType": "main_diagnosis_mismatch"
+      }
+    ]
+  },
+  {
+    "recordId": "REC006",
+    "patientId": "P000006",
+    "visitNo": 1,
+    "differences": [
+      {
+        "field": "mainDiagnosis",
+        "homePageValue": "M79.301",
+        "insuranceValue": "E11.900",
+        "differenceType": "main_diagnosis_mismatch"
+      }
+    ]
+  },
+  {
+    "recordId": "REC007",
+    "patientId": "P000007",
+    "visitNo": 1,
+    "differences": [
+      {
+        "field": "otherDiagnoses",
+        "homePageValue": "1",
+        "insuranceValue": "0",
+        "differenceType": "other_diagnosis_count_diff"
+      }
+    ]
+  },
+  {
+    "recordId": "REC008",
+    "patientId": "P000008",
+    "visitNo": 1,
+    "differences": [
+      {
+        "field": "otherDiagnoses",
+        "homePageValue": "1",
+        "insuranceValue": "0",
+        "differenceType": "other_diagnosis_count_diff"
+      }
+    ]
+  },
+  {
+    "recordId": "REC009",
+    "patientId": "P000009",
+    "visitNo": 1,
+    "differences": [
+      {
+        "field": "otherDiagnoses",
+        "homePageValue": "4",
+        "insuranceValue": "3",
+        "differenceType": "other_diagnosis_count_diff"
+      }
+    ]
+  },
+  {
+    "recordId": "REC010",
+    "patientId": "P000010",
+    "visitNo": 1,
+    "differences": [
+      {
+        "field": "operations",
+        "homePageValue": "0",
+        "insuranceValue": "0",
+        "differenceType": "operation_missing"
+      }
+    ]
+  },
+  {
+    "recordId": "REC011",
+    "patientId": "P000011",
+    "visitNo": 1,
+    "differences": [
+      {
+        "field": "operations",
+        "homePageValue": "1",
+        "insuranceValue": "0",
+        "differenceType": "operation_missing"
+      }
+    ]
+  },
+  {
+    "recordId": "REC012",
+    "patientId": "P000012",
+    "visitNo": 2,
+    "differences": [
+      {
+        "field": "operations",
+        "homePageValue": "0",
+        "insuranceValue": "0",
+        "differenceType": "operation_missing"
+      }
+    ]
+  },
+  {
+    "recordId": "REC013",
+    "patientId": "P000013",
+    "visitNo": 3,
+    "differences": [
+      {
+        "field": "dischargeWay",
+        "homePageValue": "医嘱离院",
+        "insuranceValue": "非医嘱离院",
+        "differenceType": "discharge_way_diff"
+      }
+    ]
+  },
+  {
+    "recordId": "REC014",
+    "patientId": "P000014",
+    "visitNo": 2,
+    "differences": [
+      {
+        "field": "dischargeWay",
+        "homePageValue": "死亡",
+        "insuranceValue": "医嘱转院",
+        "differenceType": "discharge_way_diff"
+      }
+    ]
+  },
+  {
+    "recordId": "REC015",
+    "patientId": "P000015",
+    "visitNo": 3,
+    "differences": [
+      {
+        "field": "dischargeWay",
+        "homePageValue": "医嘱转院",
+        "insuranceValue": "医嘱转社区卫生服务机构/乡镇卫生院",
+        "differenceType": "discharge_way_diff"
+      }
+    ]
+  },
+  {
+    "recordId": "REC016",
+    "patientId": "P000016",
+    "visitNo": 3,
+    "differences": [
+      {
+        "field": "hospitalDays",
+        "homePageValue": "3",
+        "insuranceValue": "13",
+        "differenceType": "hospital_days_diff"
+      }
+    ]
+  },
+  {
+    "recordId": "REC017",
+    "patientId": "P000017",
+    "visitNo": 2,
+    "differences": [
+      {
+        "field": "hospitalDays",
+        "homePageValue": "13",
+        "insuranceValue": "17",
+        "differenceType": "hospital_days_diff"
+      }
+    ]
+  },
+  {
+    "recordId": "REC018",
+    "patientId": "P000018",
+    "visitNo": 2,
+    "differences": [
+      {
+        "field": "hospitalDays",
+        "homePageValue": "14",
+        "insuranceValue": "14",
+        "differenceType": "hospital_days_diff"
+      }
+    ]
+  },
+  {
+    "recordId": "REC019",
+    "patientId": "P000019",
+    "visitNo": 2,
+    "differences": [
+      {
+        "field": "otherDiagnoses",
+        "homePageValue": "0",
+        "insuranceValue": "0",
+        "differenceType": "other_diagnosis_count_diff"
+      },
+      {
+        "field": "dischargeWay",
+        "homePageValue": "死亡",
+        "insuranceValue": "其他",
+        "differenceType": "discharge_way_diff"
+      }
+    ]
+  },
+  {
+    "recordId": "REC020",
+    "patientId": "P000020",
+    "visitNo": 1,
+    "differences": [
+      {
+        "field": "otherDiagnoses",
+        "homePageValue": "3",
+        "insuranceValue": "2",
+        "differenceType": "other_diagnosis_count_diff"
+      },
+      {
+        "field": "dischargeWay",
+        "homePageValue": "非医嘱离院",
+        "insuranceValue": "医嘱转社区卫生服务机构/乡镇卫生院",
+        "differenceType": "discharge_way_diff"
+      }
+    ]
+  }
+]

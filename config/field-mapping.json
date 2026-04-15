@@ -1,0 +1,84 @@
+{
+  "name": "病案首页 vs 医保结算清单 标准字段映射表",
+  "version": "1.0.0",
+  "description": "定义病案首页字段与医保结算清单字段的标准映射关系及可比性",
+  "fields": [
+    {
+      "homePageField": "patientId",
+      "insuranceField": "patient_id",
+      "comparability": "fully",
+      "dataType": "string",
+      "description": "患者ID - 核心对齐键"
+    },
+    {
+      "homePageField": "visitNo",
+      "insuranceField": "visit_no",
+      "comparability": "fully",
+      "dataType": "number",
+      "description": "住院次数 - 核心对齐键"
+    },
+    {
+      "homePageField": "admissionDate",
+      "insuranceField": "admission_date",
+      "comparability": "fully",
+      "dataType": "date",
+      "description": "入院日期"
+    },
+    {
+      "homePageField": "dischargeDate",
+      "insuranceField": "discharge_date",
+      "comparability": "fully",
+      "dataType": "date",
+      "description": "出院日期"
+    },
+    {
+      "homePageField": "mainDiagnosis",
+      "insuranceField": "main_diagnosis",
+      "comparability": "partial",
+      "dataType": "object",
+      "description": "主要诊断 - 编码体系可能不同（ICD-10 vs 医保结算编码）"
+    },
+    {
+      "homePageField": "otherDiagnoses",
+      "insuranceField": "other_diagnoses",
+      "comparability": "partial",
+      "dataType": "list",
+      "ordered": true,
+      "description": "其他诊断列表 - 数量和编码可能不一致，顺序敏感"
+    },
+    {
+      "homePageField": "operations",
+      "insuranceField": "operations",
+      "comparability": "partial",
+      "dataType": "list",
+      "ordered": true,
+      "description": "手术操作列表 - 可能存在漏报或编码差异，顺序敏感"
+    },
+    {
+      "homePageField": "dischargeWay",
+      "insuranceField": "discharge_way",
+      "comparability": "partial",
+      "dataType": "string",
+      "description": "离院方式 - 编码体系可能不同"
+    },
+    {
+      "homePageField": "hospitalDays",
+      "insuranceField": "hospitalDays",
+      "comparability": "fully",
+      "dataType": "number",
+      "description": "住院天数 - 应数值相等"
+    },
+    {
+      "homePageField": "totalCost",
+      "insuranceField": "totalCost",
+      "comparability": "partial",
+      "dataType": "number",
+      "description": "总费用 - 可能因医保结算规则不同而存在差异"
+    }
+  ],
+  "metadata": {
+    "alignKeys": ["patientId", "visitNo"],
+    "createdAt": "2026-04-12",
+    "notes": "完全可比字段可进行精确比对；部分可比字段需标准化后比对；不可比字段不纳入比对范围"
+  }
+}
